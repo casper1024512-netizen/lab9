@@ -1,0 +1,177 @@
+/* Общие стили фона */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #8fbfb6;
+}
+
+.top-nav {
+    background-color: #c4e9e2; /* Чуть более светлый верх */
+    padding: 40px;
+    display: flex;
+    justify-content: space-between; /* Текст слева, иконки справа */
+    align-items: flex-start;
+    position: relative;
+    height: 260px;
+    padding: 30px 60px;
+}
+
+/* Стили заголовка и ссылок */
+.header-text-area {
+    text-align: right;
+}
+
+.service-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.auth-links a {
+    font-size: 24px;
+    color: #1abc9c;
+    text-decoration: underline;
+    margin-right: 40px;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+
+/* Позиционирование иконок (параллакс) */
+.icons-for-parallax {
+    position: relative;
+    width: 220px;
+    height: 220px;
+}
+
+.icons-for-parallax img {
+    position: absolute;
+    width: 140px;
+}
+
+/* Наложение иконок друг на друга как на картинке */
+.icon-for-parallax-first {
+    left: 0;
+    top: 40px;
+    z-index: 3;
+}
+
+.icon-for-parallax-second {
+    left: 30px;
+    top: 10px;
+    z-index: 2;
+    opacity: 0.8;
+}
+
+.icon-for-parallax-third {
+    left: 60px;
+    top: -20px;
+    z-index: 1;
+    opacity: 0.6;
+}
+
+/* Стили постов */
+.archive {
+    padding: 40px 60px;
+}
+
+.one-post {
+    border-bottom: 1px solid #2aa198;
+    padding: 25px 0;
+    position: relative;
+}
+
+.one-post h2 a {
+    color: #16a085;
+    text-decoration: none;
+    font-size: 26px;
+}
+
+.fold-button {
+    float: right;
+    background: none;
+    border: none;
+    color: #16a085;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.logo {
+    width: 300px;   /* увеличили сильно */
+    transition: transform 0.3s ease;
+}
+.one-post.folded .article-text {
+    display: none;
+}
+
+.one-post.folded .article-author {
+    display: none;
+}
+
+.one-post.folded .article-created-date {
+    display: none;
+}
+.left-side {
+    position: relative;
+    width: 300px;
+}
+.center-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 20px;
+}
+.logo:hover {
+    transform: scale(1.08);
+}
+.left-decor {
+    position: absolute;
+    left: 40px;
+    top: 40px;
+}
+.layer {
+    position: absolute;
+    width: 150px;
+    transition: transform 0.2s linear;
+}
+.l1 {
+    top: 40px;
+    left: 0;
+    z-index: 3;
+}
+
+.l2 {
+    top: 10px;
+    left: 30px;
+    z-index: 2;
+    opacity: 0.8;
+}
+
+.l3 {
+    top: -20px;
+    left: 60px;
+    z-index: 1;
+    opacity: 0.6;
+}
+.right-info {
+    position: absolute;
+    right: 60px;
+    top: 40px;
+    text-align: right;
+}
+.service-title {
+    font-size: 34px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+.auth-links a {
+    font-size: 18px;
+    color: #1abc9c;
+    text-decoration: underline;
+    margin-left: 25px;
+}
+.one-post.folded .article-text,
+.one-post.folded .article-author,
+.one-post.folded .article-created-date {
+    display: none;
+}

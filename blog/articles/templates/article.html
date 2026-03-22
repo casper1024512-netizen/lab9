@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ article.title }}</title>
+    <link rel="stylesheet" href="{% static 'css/article.css' %}">
+</head>
+<body class="article">
+
+<div class="header">
+    <img src="{% static 'img/dpd-logo.png' %}">
+</div>
+
+<div class="article-content">
+    <h1>{{ article.title }}</h1>
+
+    <div class="article-info">
+        <div class="article-author">
+            {{ article.author.username }}
+        </div>
+        <div class="article-created-date">
+            {{ article.created_date }}
+        </div>
+    </div>
+
+    <p class="article-text">
+        {{ article.text }}
+    </p>
+
+    <div class="back-link">
+        <a href="/">Все записи</a>
+    </div>
+</div>
+
+</body>
+</html>
